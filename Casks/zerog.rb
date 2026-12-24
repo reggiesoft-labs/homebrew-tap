@@ -1,6 +1,6 @@
 cask "zerog" do
-  version "1.2.3"
-  sha256 "efdd7014dee4ba76af859a259407173436d354f5cd94832553c3e593f2a69fe3"
+  version "1.2.4"
+  sha256 "33dca1f9137f474934b812dd9655151937fb416c31f41fbbe8276e8c2f449401"
 
   url "https://github.com/reggiesoft-labs/zerog/releases/download/v#{version}/ZeroG_#{version}_universal.dmg"
   name "ZeroG"
